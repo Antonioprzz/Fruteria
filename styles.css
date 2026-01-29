@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f9f4; 
+    color: #333;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #2e7d32; 
+    color: white;
+    padding: 1.5rem 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+nav#lista {
+    background-color: #fbc02d; 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav#lista ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav#lista ul li a {
+    display: block;
+    padding: 1rem 1.5rem;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+nav#lista ul li a:hover {
+    background-color: #f9a825;
+    color: white;
+}
+
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    background: white;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #2e7d32;
+    border-bottom: 2px solid #fbc02d;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+
+/*#products {
+    display: grid;
+    grid-template-columns: repeat(2,  1fr);
+    grid-row: auto auto;
+    grid-template-areas: "title title"
+                         "desc desc"
+                        ;
+    gap: 20px;
+    text-align: left;
+}*/
+
+#products article {
+     display: grid;
+    grid-template-columns: repeat(2,  1fr);
+    grid-row: auto auto;
+    grid-template-areas: "title none"
+                         "desc img"
+                        ;
+    gap: 20px;
+
+}
+
+#products h2 {
+    text-align: center;
+}
+
+#products h3 {
+    margin-top: 1rem;
+    color: #e65100; 
+    grid-area: title;
+    text-align: center;
+}
+#products p {
+    color: #333;
+    font-size: 0.9rem;
+    grid-area: desc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+#products img {
+    width: 350px;
+    height: 320px;
+    object-fit: cover; 
+    border-radius: 8px;
+    margin: 10px 0 10px 15px;
+    border: 1px solid #ddd;
+    grid-area: img;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background-color: white;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #2e7d32;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+    margin-top: 15px;
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+label {
+    font-weight: 600;
+    color: #565e6c;
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+input, select, textarea {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #fbc02d;
+    box-shadow: 0 0 5px rgba(251, 192, 45, 0.4);
+}
+
+button[type="submit"] {
+    background-color: #2e7d32;
+    color: white;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #1b5e20; 
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #2e7d32;
+    color: white;
+    margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+    
+    nav#lista ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    
+    #products article {
+        grid-template-columns: 1fr; 
+        grid-template-areas: 
+            "title"
+            "img"
+            "desc";
+        gap: 10px;
+    }
+
+    #products img {
+        width: 100%; 
+        max-width: 100%;
+        height: auto; 
+        margin: 10px 0;
+    }
+
+    #products p {
+        padding: 0 10px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto; 
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+}

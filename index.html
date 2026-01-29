@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frutería Machaco</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Frutería Machaco</h1>
+        <p>Fruta fresca y de calidad todos los días</p>
+    </header>
+    <nav id="lista">
+        <ul>
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#about">Sobre Nosotros</a></li>
+            <li><a href="#horario">Horario</a></li>
+            <li><a href="#products">Productos</a></li>
+            <li><a href="#order">Hacer Pedido</a></li>
+            <li><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="home">
+            <h2>Bienvenidos a Frutería Machaco</h2>
+            <p>En Frutería Machaco, nos dedicamos a ofrecer la mejor selección de frutas frescas y saludables para ti y tu familia.</p>
+        </section>
+
+        <section id="about">
+            <h2>Sobre Nosotros</h2>
+            <p>Frutería Machaco es una empresa familiar con más de 20 años de experiencia en el mercado. Nos enorgullece ofrecer productos frescos y de alta calidad.</p>
+        </section>
+
+        <section id="horario" class="box">
+            <h2>Horario de apertura</h2>
+            <p>Frutería Machaco está abierta todos los días hábiles.</p>
+            <table border="1">
+                <tr>
+                    <th>Día</th>
+                    <th>Mañana</th>
+                    <th>Tarde</th>
+                    <th>Noche</th>
+                </tr>
+                <tr>
+                    <td>Lunes</td>
+                    <td rowspan="2">09:00 - 12:00<br>Especial en manzanas</td>
+                    <td>14:00 - 16:00<br>Especial en plátanos</td>
+                    <td rowspan="3">19:00 - 21:00<br>Especial en uvas</td>
+                </tr>
+                <tr>
+                    <td>Martes</td>
+                    <td>16:00 - 18:00<br>Especial en fresas</td>
+                </tr>
+                <tr>
+                    <td>Miércoles</td>
+                    <td colspan="2">10:00 - 15:00<br>Especial en naranjas</td>
+                </tr>
+                <tr>
+                    <td>Jueves</td>
+                    <td>09:00 - 11:00<br>Especial en fresas</td>
+                    <td colspan="2">14:00 - 20:00<br>Especial en manzanas</td>
+                </tr>
+                <tr>
+                    <td>Viernes</td>
+                    <td colspan="3">17:00 - 19:00<br>Especial en uvas</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="products">
+            <h2>Nuestros Productos</h2>
+
+            <article>
+            <h3>Manzanas 1,25€ KG</h3>
+            <p >Ofrecemos manzanas frescas de diversas variedades, perfectas para comer o cocinar.</p>
+            <img src="https://cdn.portalfruticola.com/2022/03/ManzanasdeWashington-1536x1024-1-1024x683.jpg" alt="Manzanas frescas">
+            </article>
+
+            <article>
+                <h3>Plátanos 1,75€ KG</h3>
+            <p>Nuestros plátanos son dulces y nutritivos, ideales para un snack saludable.</p>
+            <img src="https://laprosperidad.es/wp-content/uploads/2021/05/platano_850-k3BB-984x468@Canarias7.jpg" alt="Plátanos">
+            </article>
+
+            <article>
+            <h3>Naranjas 1,50€ KG</h3>
+            <p>Disfruta de nuestras naranjas jugosas, ricas en vitamina C.</p>
+            <img src="https://sanufoods.com/images/citrus/navel-oranges.jpg" alt="Naranjas">
+            </article>
+
+            <article>
+            <h3>Fresas 2,50€ KG</h3>
+            <p>Las fresas son frutas dulces y ricas en vitamina C, ideales para postres o snacks.</p>
+            <img src="https://www.publicdomainpictures.net/pictures/280000/nahled/fresh-strawberries-1541771850VLh.jpg" alt="Fresas">
+            </article>
+            
+            <article>   
+            <h3>Uvas 3,00€ KG</h3>
+            <p>Nuestras uvas son frescas y perfectas para comer solas o en ensaladas.</p>
+            <img src="https://agronegociosperu.org/wp-content/uploads/2022/02/0894c870-9fd8-4cb6-9f31-e4a817bdf263.jpeg" alt="Uvas">
+            </article>
+        </section>
+
+        <section id="order">
+            <h2>Realiza tu Pedido</h2>
+            <p>Selecciona las frutas que deseas y la cantidad en kilogramos.</p>
+            <form id="order-form">
+                <label for="fruta-select">Elige tu fruta:</label>
+                <select id="fruta-select" name="fruta">
+                    <option value="manzanas">Manzanas (1,25€/KG)</option>
+                    <option value="platanos">Plátanos (1,75€/KG)</option>
+                    <option value="naranjas">Naranjas (1,50€/KG)</option>
+                    <option value="fresas">Fresas (2,50€/KG)</option>
+                    <option value="uvas">Uvas (3,00€/KG)</option>
+                </select>
+
+                <label for="cantidad">Cantidad (KG):</label>
+                <input type="number" id="cantidad" name="cantidad" min="1" step="0.5" placeholder="Ej: 2.5">
+
+                <button type="submit">Añadir al pedido</button>
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contacto</h2>
+            <section id="contact-info">
+                <h2>Información de Contacto</h2>
+                <p>Dirección: Calle Gustavo Adolfo Becquer 49, Manzanilla, España</p>
+                <p>Teléfono: +34 951 234 567</p>
+                <p>Email: info@fruteriamachaco.com</p>
+            </section>  
+            <section id="suggestions">
+                <h2>Envíanos tus Sugerencias</h2>
+                <p>Tu opinión es importante para nosotros. Comparte tus sugerencias, comentarios o ideas para mejorar nuestros servicios.</p>
+                <form id="suggestions-form">
+                    <label>Nombre completo</label>
+                    <input type="text" placeholder="Ingresa tu nombre">
+
+                    <label>Correo electrónico</label>
+                    <input type="email" placeholder="Ingresa tu correo">
+
+                    <label>Asunto</label>
+                    <input type="text" placeholder="Asunto de tu mensaje">
+
+                    <label>Mensaje</label>
+                    <textarea placeholder="Escribe tu mensaje aquí"></textarea>
+                    
+                    <button type="submit">Enviar Sugerencia</button>
+                </form>
+            </section>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Frutería Machaco. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
